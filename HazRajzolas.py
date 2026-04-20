@@ -2,7 +2,7 @@ import turtle
 
 turtle.speed(0)
 turtle.color("purple")
-turtle.width(3)
+turtle.width(5)
 
 hossz = 100
 szog = 90
@@ -14,5 +14,10 @@ while i < 4:
     turtle.right(szog)
 
     i += 1
+
+turtle.left(45)
+turtle.forward(hossz / 1.41)
+turtle.right(szog)
+turtle.forward(hossz / 1.41)
 
 turtle.done()
